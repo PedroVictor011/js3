@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Nomes</title>
+</head>
+<body>
+  <h1>Programa com While, For e For...of</h1>
+  <p>Abra o console (F12 → Console) para ver os resultados.</p>
+
+  <script>
+ 
+    let nomes = [];
+
+    
+    while (true) {
+      let entrada = prompt("Digite um nome (ou 'sair' para encerrar):");
+
+      if (entrada === null) {
+      t
+        break;
+      }
+
+      if (entrada.toLowerCase() === "sair") {
+       
+        break;
+      }
+
+      nomes.push(entrada);
+    }
+
+    console.log("=== Lista com índices (usando for) ===");
+    
+    for (let i = 0; i < nomes.length; i++) {
+      console.log((i + 1) + ": " + nomes[i]);
+    }
+
+    console.log("=== Mensagens personalizadas (usando for...of) ===");
+   
+    for (let nome of nomes) {
+      console.log("Bem-vindo(a), " + nome + "!");
+    }
+  </script>
+</body>
+</html>
